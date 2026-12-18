@@ -3,7 +3,6 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2610.05967-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.05967)
 [![Project page](https://img.shields.io/badge/Project-Page-52665A?style=flat-square&logo=googlechrome&logoColor=white)](https://shreshthsaini.github.io/jld/)
 [![Code](https://img.shields.io/badge/GitHub-Code-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/shreshthsaini/jld)
-[![Blog](https://img.shields.io/badge/Read-Blog-6B6259?style=flat-square)](https://shreshthsaini.github.io/jld/blog/)
 
 [Try the demo](https://huggingface.co/spaces/shreshthsaini/JLD-demo) |
 [Fitted lens on Hugging Face](https://huggingface.co/shreshthsaini/JLD) |

@@ -1627,11 +1627,6 @@
       "sha256": "b3ed1fb13d72230874d3b806da6d566c19a22471db5c586c4b98f1357a62be22"
     },
     {
-      "file": "blog/index.html",
-      "bytes": 16991,
-      "sha256": "8bb7b471ae094656491f67f3fffa0ed1ced427596e698607228f2bbd8c299b36"
-    },
-    {
       "file": "data/VIDEO_README.md",
       "bytes": 3650,
       "sha256": "4040da59507fdac747d8e0126840aa4c28e456fa4347cad814159b1738cde433"
@@ -1668,18 +1663,13 @@
     },
     {
       "file": "data/report.html",
-      "bytes": 9858,
-      "sha256": "9aac8a0da0f91107cf222b5e162a1cfcf65cb37bbbc05cbbfaef9bf8ed477eeb"
+      "bytes": 9866,
+      "sha256": "6e9a07a92553cf36465c9171db93fc088b9161863e5d499ce8f553995b93c9a3"
     },
     {
       "file": "data/scorecard_resolution.csv",
       "bytes": 9882,
       "sha256": "8188c83170dcb9e9b34545c8cc75df9eb472ddb40986c133542f82f3ab693b83"
-    },
-    {
-      "file": "data/site-data.js",
-      "bytes": 19009,
-      "sha256": "1d6a0e7a36062824b93d8e021b7c503e259aa20eb80a3ce96a0dae78e27e6fba"
     },
     {
       "file": "data/source-provenance.json",
@@ -1782,11 +1772,6 @@
       "sha256": "385f58f6d33042e93096daffcb72e8d8bda9cb6851bf970160161391fe96bcd4"
     },
     {
-      "file": "data/video-maps.js",
-      "bytes": 24933,
-      "sha256": "e4418f560a2d99773acc591c39990384a1451da487db6b478a91230c8fa720bc"
-    },
-    {
       "file": "data/video-maps.json",
       "bytes": 31830,
       "sha256": "84af6d837992bc2cf2a497b6e676f809f2feb981a22df1f46513ded79757e368"
@@ -1823,18 +1808,33 @@
     },
     {
       "file": "index.html",
-      "bytes": 23573,
-      "sha256": "0a4f0ad2298971ebdb978b24e75b4d6f5ee1c67ea3f64d315f83d10ebe634604"
+      "bytes": 11839,
+      "sha256": "b13d158fba38a5947cc1b710a343c8190be5821d5a7adda7a4de105b0fd60f4e"
     },
     {
       "file": "site.js",
-      "bytes": 12075,
-      "sha256": "0af7075146394827a3ac0afd0d968944badd84daa8d615031ba93a8260ea27cd"
+      "bytes": 2200,
+      "sha256": "aa23cb67620eea9c682af7b230d27d44f3d9ee60e2e2f0b5a22816c405fc9368"
     },
     {
       "file": "style.css",
-      "bytes": 11478,
-      "sha256": "ae44d26aa0956c6b1dfe8cee35581724ca94ce5277b0892833d2995895e06e1e"
+      "bytes": 8243,
+      "sha256": "5d5de5d82445aff6d82533a11b6ca59bfe1f7e53da1b2ea069d730587c254d83"
+    },
+    {
+      "file": "assets/paper/pipeline.webp",
+      "bytes": 57758,
+      "sha256": "d607378cb3c47ee38787f26c739c500e97cfe471fb5bd04b103d7190ef8b6d17"
+    },
+    {
+      "file": "assets/videos/jld-explainer.jpg",
+      "bytes": 624154,
+      "sha256": "dd712bc95a53a86a39a7a9202fc4af8b8a44efb9681fc252528b327ff807d59c"
+    },
+    {
+      "file": "assets/videos/jld-explainer.mp4",
+      "bytes": 14204602,
+      "sha256": "c9d05f300618c8cd43e3ccc7a6a57bb9e2cf6d65318249ef5eb730580052ed2d"
     }
   ]
 }
