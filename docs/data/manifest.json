@@ -1828,13 +1828,13 @@
     },
     {
       "file": "assets/videos/jld-explainer.jpg",
-      "bytes": 624154,
-      "sha256": "dd712bc95a53a86a39a7a9202fc4af8b8a44efb9681fc252528b327ff807d59c"
+      "bytes": 1230233,
+      "sha256": "8dcc320bd89ffad3fdb3a2daca691fdc16fe6bcca76e1c3a89e99276e4a67002"
     },
     {
       "file": "assets/videos/jld-explainer.mp4",
-      "bytes": 14204602,
-      "sha256": "c9d05f300618c8cd43e3ccc7a6a57bb9e2cf6d65318249ef5eb730580052ed2d"
+      "bytes": 14116118,
+      "sha256": "c43c42de0b7aac82105d7b88791575490206c65bb309fca1f98d1ff99f138986"
     }
   ]
 }
